@@ -1,0 +1,14 @@
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\bin\Debug\net8.0\oaipprlad.exe
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\bin\Debug\net8.0\oaipprlad.deps.json
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\bin\Debug\net8.0\oaipprlad.runtimeconfig.json
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\bin\Debug\net8.0\oaipprlad.dll
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\bin\Debug\net8.0\oaipprlad.pdb
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.AssemblyInfoInputs.cache
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.AssemblyInfo.cs
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.csproj.CoreCompileInputs.cache
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.dll
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\refint\oaipprlad.dll
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.pdb
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\oaipprlad.genruntimeconfig.cache
+C:\Users\Sabakkaa\source\repos\oaipprlad\oaipprlad\obj\Debug\net8.0\ref\oaipprlad.dll
